@@ -1,20 +1,36 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# BhashaMitra
 
-# Run and deploy your AI Studio app
+### Offline-First AI Classroom Companion for Teachers
 
-This contains everything you need to run your app locally.
+BhashaMitra is an offline-first AI-powered classroom companion designed to support teachers in low-resource environments.
 
-View your app in AI Studio: https://ai.studio/apps/dc8d8ea3-5197-4dd0-b441-3d72cce32c98
+## 🌟 Features
 
-## Run Locally
+- 📚 Class-wise learning resources
+- 🗣️ Voice-based classroom assistance
+- 🌐 Multilingual translation
+- 📝 Worksheets and assessments
+- 🧠 AI-powered learning support
+- 📊 Student assessment and benchmarking
+- 💾 Offline-first functionality
+- ⚡ Designed for low-end devices and limited connectivity
 
-**Prerequisites:**  Node.js
+## 🎯 Objective
 
+BhashaMitra aims to help teachers deliver effective learning experiences even in environments with limited or unreliable internet connectivity.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 🛠️ Tech Stack
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Gemini API
+- Local Storage / IndexedDB
+
+## 🚀 Running Locally
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Nandini-77/Internal_sih.git
